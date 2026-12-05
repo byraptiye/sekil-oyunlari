@@ -1,6 +1,6 @@
 // Şekil Oyunları: internetsiz çalışma katmanı.
 // Güncelleme yaptığında VERSION'u değiştir; tablet internete bağlanınca yeni sürümü alır.
-const VERSION = 'sekil-v2';
+const VERSION = 'sekil-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
